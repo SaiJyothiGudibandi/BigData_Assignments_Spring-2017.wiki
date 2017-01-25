@@ -13,12 +13,19 @@ I just kept the pseudo code for the ODD MAN OUT problem which have mentioned in 
 **Here is the pseudo code for the ODD MAN OUT problem:**
 
 Consider Integers in Unsorted array a[0..n-1]
+
 function OddManOut(a, n)
+
  v = 0
+
  for every number in the array(i from 0 to n-1 )
+
  v = v XOR a[i]
+
  return v
+
 end
+
 Here v gives the resultant number which exactly appears only once in the array.
 
 In this we are just doing the XOR operation between the integers in the array, that operation results the number that appears exactly once the unsorted array.
