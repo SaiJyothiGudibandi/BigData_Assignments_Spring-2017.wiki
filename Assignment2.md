@@ -5,7 +5,7 @@
 
 ## Class ID: 12
 
-In this spark program, I used spark transformations like **map, flapMap, sortByKey**, coalesce and spark actions like **collect(), count(), saveAsTextFile(path), foreach(func).** In this program, first it reads the textfile by using the sc.textFile(".."), after every line is considered as a tupple, maping is done for the tupple 
+In this spark program, I used spark transformations like **map, flapMap, sortByKey**, coalesce and spark actions like **collect(), count(), saveAsTextFile(path), foreach(func).** In this program, first it reads the textfile by using the sc.textFile(".."), after every line is considered and maping is done based on the sentences. The output will have the alphabetical sorted order of sentences with the number of occurrences in the text file. And finally the output will be saved in Output file.
 
 
 
