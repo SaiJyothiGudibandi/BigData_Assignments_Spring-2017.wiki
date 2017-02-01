@@ -17,6 +17,13 @@ Screenshots:
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(5).png]]
 
+**Input TextFile:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(7).png]]
+
+
+**OutPut TextFile:**
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(6).png]]
 
 
