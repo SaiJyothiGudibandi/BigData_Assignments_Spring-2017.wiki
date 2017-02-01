@@ -19,7 +19,7 @@ Screenshots:
 
 **Input TextFile:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(7).png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Documentation/Assignment2/Screenshots/Screenshot%20(7).png]]
 
 
 **OutPut TextFile:**
