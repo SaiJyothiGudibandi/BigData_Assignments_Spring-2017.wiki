@@ -9,7 +9,6 @@ In this spark program, I used spark transformations like **map, flapMap, sortByK
 
 
 
-
 Screenshots:
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(4).png]]
@@ -26,4 +25,6 @@ Screenshots:
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Screenshot%20(6).png]]
 
+## **Map Reduce Paradigm:**
 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Documentation/Assignment2/Screenshots/Diagram.PNG]]
