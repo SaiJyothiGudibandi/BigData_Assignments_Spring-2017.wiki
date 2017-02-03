@@ -27,4 +27,4 @@ Screenshots:
 
 ## **Map Reduce Paradigm:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Documentation/Assignment2/Screenshots/Diagram.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment2/Documentation/Screenshots/Diagram.PNG]]
