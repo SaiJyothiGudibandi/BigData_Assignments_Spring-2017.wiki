@@ -40,8 +40,9 @@ I used the dataset for the chimpanzee’s daily movements scenario by taking pre
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/5.png]]
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/Frames.png]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/ImageAnnotations.PNG]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/MainFrames.png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/ImageAnnotations.PNG]]
 
 **Summary:**
 
