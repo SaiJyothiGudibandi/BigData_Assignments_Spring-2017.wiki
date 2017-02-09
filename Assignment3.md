@@ -34,12 +34,21 @@ I used the dataset for the chimpanzee’s daily movements scenario by taking pre
 **Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API**
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/1.png]]
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/2.png]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/3.png]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/4.png]]
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/5.png]]
 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/3.png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/4.png]]
+
+ Generated Frames:
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/Frames.png]]
+
+ Generated Key Frames:
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/MainFrames.png]]
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/ImageAnnotations.PNG]]
