@@ -18,7 +18,7 @@ In this scenario, I used different random which we see or in used in our life. T
 
 Different Categories of images used in this scenario are car, clock, flower, fruit, laptop, minios, mobile, puppy, robot, statue.
 
-Output ScreenShots:
+**Output ScreenShots:**
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment4/Documentation/screenshots/1.png]]
 
