@@ -18,16 +18,17 @@ Images Used:
 
 Different Categories of images used in this scenario are apple, bag, books, cake, chocolate, laptop, lock, mobile, trees, watch.
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/1.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/Screenshot%20(26).png]]
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/2.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/1.png]]
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/3.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/2.png]]
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/4.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/3.png]]
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment3/Documentation/Screenshots/5.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/4.png]]
 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/1/5.png]]
 
 2.	Client Application using Spark API 
 Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial
