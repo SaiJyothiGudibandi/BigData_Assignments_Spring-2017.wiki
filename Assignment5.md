@@ -33,8 +33,50 @@ Different Categories of images used in this scenario are apple, bag, books, cake
 2.	Client Application using Spark API 
 Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial
 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Screenshot%20(39).png]]
 
-3.	Google Conversion Actions API 
-Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial.
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Screenshot%20(38).png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Capture.PNG]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Screenshot%20(37).png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Screenshot%20(35).png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/2/Screenshot%20(33).png]]
+
+3.Google Conversion Actions API:
+
+Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video.
+
+I have build a agent using API.AI and created Intents and Entities about the video summary. Created documents in MLAB and deployed the jar file in heroku and generated the webhook url.
+
+[[]]
+
+Agent:
+
+Created VideoSummary Agent in API.AI
+
+[[]]
+
+Intents:
+
+Created Intents in API.AI related to the VideoSummary like default welcome intent, review of the summary, top annotations in the video and summary of the video etc.
+
+[[]]
+
+Webhook URL:
+
+Place the URL generated from heroku in the Fulfillment window
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/3/Screenshot%20(30).png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/3/Screenshot%20(29).png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/3/Screenshot%20(28).png]]
+
+Simulator Output:
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment5/Documentation/Screenshots/3/Screenshot%20(27).png]]
 
 
