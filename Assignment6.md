@@ -14,7 +14,7 @@ I have the run the program and given video as input and some of the images of th
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/Screenshot%20(78).png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Source/SparkProgram/FeatureExtraction/data/1.jpg]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/pi.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/pi.jpg]]
 
 **Output:**
 
