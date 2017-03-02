@@ -11,3 +11,8 @@ Class ID: 12
 
 [[]]
 [[]]
+[[]]
+
+# 2.Android Application using Spark API/Clarifai API:
+
+# Write an Android application 1)Image classification (fuzzy) and object detection through the Spark API 2)Image classification/object detection using Clarifai API https://www.clarifai.com/api Refer to Tutorial 6 for fuzzy image classification/object detection. Refer to Tutorial 5 Spark API tutorial. Refer to Tutorial 3 Clarifai API tutorial.
