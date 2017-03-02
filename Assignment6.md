@@ -4,9 +4,10 @@ Name: SaiJyothi Gudibandi
 
 Class ID: 12
 
-**1.Spark Programming:  **
-**Write a spark program for the following Machine Learning Task.  **
-**Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.**
+**1.Spark Programming:  
+Write a spark program for the following Machine Learning Task.  
+
+Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.**
 
 I have the run the program and given video as input and some of the images of the input video. I haverun the input on the Object Detection program and as a result it will show a bounding box around the image based on which are given as input to the program.
 
