@@ -11,10 +11,10 @@ Class ID: 12
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/1.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/2.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/3.png]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/4.png]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/5.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/p1.PNG]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/p2.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/4.png]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/5.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/DT.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/RF.png]]
 
