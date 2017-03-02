@@ -24,7 +24,6 @@ I have the run the program and given video as input and some of the images of th
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/3.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/p1.PNG]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/p2.PNG]]
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/4.png]]
 
 **Feature Extraction:**
 
@@ -32,6 +31,7 @@ I have run the feature extraction program with the same images and obtained the 
 
 Input Program:
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/Capture.JPG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/4.png]]
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment6/Documentation/5.png]]
 
 **Decision Tree:**
