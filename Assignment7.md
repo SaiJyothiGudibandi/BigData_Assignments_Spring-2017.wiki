@@ -35,10 +35,12 @@ So now we have imported various libraries we needed for implementing the Linear 
 After we import these libraries we can now retreive the boston data and start building our model. I have then split the data into testing and training sets and calculated the training and testing errors.
 
 Below are the screenshots of the program
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/1.JPG]]
 
-[[]]
+Once we run the program we obtain the below output 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/op.JPG]]
 
-[[]]
+3)Representation of Plot (Price of House Vs No. of rooms per dwelling) 
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/grapg.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/op1.JPG]]
