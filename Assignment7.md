@@ -1,16 +1,14 @@
-# Assignment7
+**SaiJyothi Gudibandi**
 
-## SaiJyothi Gudibandi
+**R.No:12**
 
-## R.No:12
+**Write a TensorFlow program for the following Task.**
 
-# Write a TensorFlow program for the following Task.
+**a.Implement linear regression for dataset that is not covered in class (e.g. Boston Dataset -https://archive.ics.uci.edu/ml/datasets/Housing).**
 
-# a.Implement linear regression for dataset that is not covered in class (e.g. Boston Dataset -https://archive.ics.uci.edu/ml/datasets/Housing).
+**b.Plot training cost using Matplotlib in python. c.Implement cross-validation (Optional)**
 
-# b.Plot training cost using Matplotlib in python. c.Implement cross-validation (Optional)
-
-# c.Implement cross-validation
+**c.Implement cross-validation**
 
 In this assignment, I generated a linear regression model using one of the live data sets. Here, I have considered the Boston data set and built a model based on this data set.
 
