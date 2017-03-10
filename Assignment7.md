@@ -1,4 +1,8 @@
-Assignment7
+# Assignment7
+
+## SaiJyothi Gudibandi
+
+## R.No:12
 
 # Write a TensorFlow program for the following Task.
 
@@ -6,15 +10,19 @@ Assignment7
 
 # b.Plot training cost using Matplotlib in python. c.Implement cross-validation (Optional)
 
-Our goal of this assignment is to generate a linear regression model using one of the existing data sets. Here in my case I have opted the Boston data set and built a model based on this data set.
+# c.Implement cross-validation
 
-Overview of Boston dataset
+In this assignment, I generated a linear regression model using one of the live data sets. Here, I have considered the Boston data set and built a model based on this data set.
+
+**Considered Boston data-set:**
 
 Concerns housing values in suburbs of Boston.
 
 Number of Instances: 506
-Number of Attributes: 13 continuous attributes (including "class" attribute "MEDV"), 1 binary-valued attribute.
-Attribute Information:
+Number of Attributes: 13 
+continuous attributes (including "class" attribute "MEDV"), one binary-valued attribute.
+
+**Information about the attribute:**
 
 CRIM per capita crime rate by town
 ZN proportion of residential land zoned for lots over 25,000 sq.ft.
@@ -32,15 +40,31 @@ LSTAT % lower status of the population
 MEDV Median value of owner-occupied homes in $1000's
 So now we have imported various libraries we needed for implementing the Linear regression model which are * matplotlib * sklearn * pandas
 
-After we import these libraries we can now retreive the boston data and start building our model. I have then split the data into testing and training sets and calculated the training and testing errors.
+After importing all the required libraries, now we can redeem the boston data and we can build our model. Then I splited the data into testing and training data and calculated the corresponding errors.
 
-Below are the screenshots of the program
+**Below are the screenshots of program and outputs:**
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/1.JPG]]
 
-Once we run the program we obtain the below output 
+**Output:**
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/op.JPG]]
 
-3)Representation of Plot (Price of House Vs No. of rooms per dwelling) 
+**Graph:**
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/grapg.JPG]]
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/op1.JPG]]
+
+
+Like thos I have calculated the costs of the testing and training data sets, weights, bias and corresponding errors.
+
+Training Cost: 36.2497
+
+Testing Cost:1.42109e^-14
+
+W:3.35098
+
+b:-2.07693
+
+Absolute Mean Square Loss Difference: 36.2497
