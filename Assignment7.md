@@ -55,7 +55,7 @@ After importing all the required libraries, now we can redeem the boston data an
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment7/Documentation/op1.JPG]]
 
 
-Like thos I have calculated the costs of the testing and training data sets, weights, bias and corresponding errors.
+Like this I have calculated the costs of the testing and training data sets, weights, bias and corresponding errors.
 
 Training Cost: 36.2497
 
