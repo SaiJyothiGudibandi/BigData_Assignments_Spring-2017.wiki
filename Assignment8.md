@@ -61,6 +61,11 @@ Train Data:
 
 In this Google cardboard App, I have coded a 360 degress roatates treasure hunt game.
 
+In 360 Degrees Video Application, I have developed an app which takes a video as an input data and it will give the 360 degrees view of that input video.
+
+Below are the Screenshots of application outputs:
+
+
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202008.png]]
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202018.png]]
