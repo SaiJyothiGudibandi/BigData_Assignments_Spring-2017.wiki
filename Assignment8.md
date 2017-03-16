@@ -83,22 +83,13 @@ In this Google cardboard App, I have coded a 360 degress roatates treasure hunt 
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202232.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202240.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202250.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202257.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202307.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Android/Screenshot_20170315-202319.png]]
 
-[[]]
-
-[[]]
-
-[[]]
-
-[[]]
-
-[[]]
