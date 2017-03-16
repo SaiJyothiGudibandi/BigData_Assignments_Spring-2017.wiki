@@ -2,11 +2,11 @@
 
 **R.No:12**
 
-1. TensorFlow Programming: 
+_**1. TensorFlow Programming: **_
 
-Write a TensorFlow program for the following Task.  
+**_Write a TensorFlow program for the following Task.  _**
 
-a.Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy,
+_a.Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy,_
 
 Dataset:
 
@@ -36,9 +36,9 @@ Below are the Screenshots of Program and outputs:
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Tensorflow/out.JPG]]
 
-b.Visualizations(Tensor Board): training and testing both. 
+_**b.Visualizations(Tensor Board): training and testing both. **_
 
-https://www.tensorflow.org/programmers_guide/reading_dataIn the Wiki Page, include a brief description of your dataset and your approach/results for this task.
+https://www.tensorflow.org/programmers_guide/reading_data
 
 TensorBoard:
 
@@ -56,8 +56,8 @@ Train Data:
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment8/Documentation/Tensorflow/graph.JPG]]
 
-2.Develop a Cardboard App that is relevant to your own project
-360 Video Viewer with an additional feature such as 
+**_2.Develop a Cardboard App that is relevant to your own project_**
+**_360 Video Viewer with an additional feature such as _**
 
 In this Google cardboard App, I have coded a 360 degress roatates treasure hunt game.
 
