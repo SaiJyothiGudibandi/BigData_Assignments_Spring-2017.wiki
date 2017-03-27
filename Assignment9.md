@@ -35,20 +35,25 @@ c.Connect it to Clarifai API or Spark API
 
 Heroku Url:
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/heroku.PNG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/Screenshot%20(88).png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/flowers.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/flower1.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/roses1.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/rose.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/tulips1.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/tulip.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/orchids1.png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/orchids.png]]
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment9/Documentation/Api.Ai/lily.png]]
+
