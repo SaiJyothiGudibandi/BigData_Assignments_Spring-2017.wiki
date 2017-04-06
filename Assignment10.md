@@ -1,9 +1,9 @@
 # SaiJyothi Gudibandi4
 # Class Id:12
 
-## Assignment 10
 
 **TensorFlow Programming:** 
+
 Write a TensorFlow program for the following Task a.Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc. b.Visualizations (Tensor Board): training, loss, weights etc. and validation c.Report Confusion Matrix for training and validation/testing.In the Wiki Page, include a brief description of your dataset and your approach/results for this task
 
 **Dataset which is taken in the program:**
@@ -14,7 +14,7 @@ In this program, I have taken vegitables dataset with califlower, carrot and cap
 
 This the program to train the model using the datasets
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_program.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_prgrm.JPG]]
 
 **Output:**
 
@@ -22,7 +22,7 @@ This is the output of the training program and I have calculated the Final Test 
 
 Accuracy = 90.9%
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_accuracy.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_prgrm_op.JPG]]
 
 **Test Program:**
 
@@ -32,7 +32,8 @@ I have given an input image as carrot and calculated the accuracy and obtained t
 
 **Below are the screenshots of the training dataset program:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_program1.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_prgrm1.JPG]]
+
 
 **Output:**
 
@@ -42,11 +43,11 @@ capsicum   : 0.0096
 
 From the above result we can predict the the given input image is apple as it has highest accuracy.
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_accuracy1.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_prgrm_op1.JPG]]
 
 **Tensorboard:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/tb_accuracy.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_accuracy.JPG]]
 
 **Cross Entropy:**
 
@@ -54,11 +55,11 @@ From the above result we can predict the the given input image is apple as it ha
 
 **Histograms:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_Histograms.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_cross%20entropy.JPG]]
 
 **Final Training ops:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_OPS.PNG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_final%20OP.JPG]]
 
 **Distributions:**
 
