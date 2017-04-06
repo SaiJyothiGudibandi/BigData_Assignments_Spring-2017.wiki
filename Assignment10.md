@@ -63,6 +63,10 @@ From the above result we can predict the the given input image is carrot as it h
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_final%20OP.JPG]]
 
+**Graph:**
+
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/TB_graph.PNG]]
+
 **Distributions:**
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/distribution%20graph.JPG]]
