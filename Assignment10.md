@@ -66,3 +66,19 @@ From the above result we can predict the the given input image is carrot as it h
 **Distributions:**
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/distribution%20graph.JPG]]
+
+Visual Question Answering Using Google Conversation API:
+
+First a Client App which links web application and web simulator is deployed in heroku and a URL is generated that url is given in Webhook in API.AI
+
+**Below are the screenshots of Google Conversation API:**
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
