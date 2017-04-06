@@ -1,1 +1,65 @@
-Assignment10
+# SaiJyothi Gudibandi4
+# Class Id:12
+
+## Assignment 10
+
+**TensorFlow Programming:** 
+Write a TensorFlow program for the following Task a.Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc. b.Visualizations (Tensor Board): training, loss, weights etc. and validation c.Report Confusion Matrix for training and validation/testing.In the Wiki Page, include a brief description of your dataset and your approach/results for this task
+
+**Dataset which is taken in the program:**
+
+In this program, I have taken vegitables dataset with califlower, carrot and capsicum datasets.
+
+**Below are the screenshots of the training dataset program:**
+
+This the program to train the model using the datasets
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_program.PNG]]
+
+**Output:**
+
+This is the output of the training program and I have calculated the Final Test Accuracy
+
+Accuracy = 90.9%
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_accuracy.PNG]]
+
+**Test Program:**
+
+This is the program To test the training model. I have given an input image and predicted the type of image using this testing program.
+I have given an input image as carrot and calculated the accuracy and obtained the below result.
+
+
+**Below are the screenshots of the training dataset program:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_program1.PNG]]
+
+**Output:**
+
+carrot     : 0.97946
+califlower : 0.01089 
+capsicum   : 0.0096
+
+From the above result we can predict the the given input image is apple as it has highest accuracy.
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_accuracy1.PNG]]
+
+**Tensorboard:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/tb_accuracy.PNG]]
+
+**Cross Entropy:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_cross_entropy.PNG]]
+
+**Histograms:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_Histograms.PNG]]
+
+**Final Training ops:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_OPS.PNG]]
+
+**Distributions:**
+
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/distribution%20graph.JPG]]
