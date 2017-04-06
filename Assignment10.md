@@ -79,7 +79,7 @@ First a Client App which links web application and web simulator is deployed in 
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/entities.JPG]]
 
-[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/capsicum1.JPG]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/capsicum11.JPG]]
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/capsicum.png]]
 
