@@ -43,7 +43,7 @@ califlower : 0.01089
 
 capsicum   : 0.0096
 
-From the above result we can predict the the given input image is apple as it has highest accuracy.
+From the above result we can predict the the given input image is carrot as it has highest accuracy.
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/Retrain_prgrm_op1.JPG]]
 
