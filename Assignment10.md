@@ -38,7 +38,9 @@ I have given an input image as carrot and calculated the accuracy and obtained t
 **Output:**
 
 carrot     : 0.97946
+
 califlower : 0.01089 
+
 capsicum   : 0.0096
 
 From the above result we can predict the the given input image is apple as it has highest accuracy.
@@ -55,7 +57,7 @@ From the above result we can predict the the given input image is apple as it ha
 
 **Histograms:**
 
-[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_cross%20entropy.JPG]]
+[[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/TB_histograms.JPG]]
 
 **Final Training ops:**
 
