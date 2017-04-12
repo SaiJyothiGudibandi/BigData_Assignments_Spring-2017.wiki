@@ -71,6 +71,13 @@ From the above result we can predict the the given input image is carrot as it h
 
 [[https://github.com/saijyothi9/BigData_Spring2017/blob/master/Assignment10/Documentation/Tensorflow/distribution%20graph.JPG]]
 
+Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features a.Web application for Visual Question answering b.Connect the web application to TensorFlow API c.(Bonus) conversation Q/A application using Google Conversation Action A
+
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/califlower1.PNG]]
+
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/Califlower_score.PNG]]
+
+
 Visual Question Answering Using Google Conversation API:
 
 First a Client App which links web application and web simulator is deployed in heroku and a URL is generated that url is given in Webhook in API.AI
