@@ -85,7 +85,7 @@ Develop a Web-based Application for Visual Question Answering that is relevant t
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/califlower1.PNG]]
 
-Accuracy:
+Califlower Accuracy:
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/Califlower_score.PNG]]
 
