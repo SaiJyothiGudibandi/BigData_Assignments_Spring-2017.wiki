@@ -73,6 +73,10 @@ From the above result we can predict the the given input image is carrot as it h
 
 Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features a.Web application for Visual Question answering b.Connect the web application to TensorFlow API c.(Bonus) conversation Q/A application using Google Conversation Action A
 
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/Capsicum.PNG]]
+
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/Carrot.PNG]]
+
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/califlower1.PNG]]
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment10/Documentation/Tensorflow/Califlower_score.PNG]]
