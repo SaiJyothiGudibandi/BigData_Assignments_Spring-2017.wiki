@@ -1,4 +1,4 @@
-Assignment11:
+
 1.TensorFlowProgramming: Write a TensorFlow program for the following Task. a.Generate captions for your own dataset that is not covered in class tutorial using the model provided.b.Generate 4 captions for each image. (Beam Search k=4)In the Wiki Page, include a brief description of your dataset and your approach/results for this task.
 
 This assignment program is to generate captions for our images. Here we considered a dataset for training the images and obtaining the particular image captions. We are then using this data to generate captions to our dataset.
