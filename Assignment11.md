@@ -29,12 +29,12 @@ This section deals with the interaction of human and the program using the Googl
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/DD_OP.png]]
 
-[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/MM_WEB.JPG]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/MM_simulator.JPG]]
 
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/MM_OP.png]]
 
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/TJ_Simulator.JPG]]
+
 [[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/TJ_OP.png]]
 
-[[]]
 
-[[]]
