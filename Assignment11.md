@@ -19,21 +19,21 @@ Each caption consists of a score which tells us about the relation of the captio
 
 This section deals with the interaction of human and the program using the Google Conversation API. This can be achieved by uploading the image classification tensorflow project to heroku and linking it with the web based UI. This way when we ask for a certain class of images the image is then queried in the tensorflow application and then the corresponding images are displayed in the Web UI.
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/eNTITIES.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/iNTENTS.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/URL.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/DD_WEB.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/DD_OP.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/MM_WEB.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/MM_OP.png]]
 
-[[]]
+[[https://github.com/saijyothi9/BigData_Assignments_Spring-2017/blob/master/Assignment11/Documentation/client%20app/TJ_OP.png]]
 
 [[]]
 
